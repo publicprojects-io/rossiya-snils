@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:rossiya_snils, "~> 0.1.0"}
+    {:rossiya_snils, "~> 0.1.1"}
   ]
 end
 ```

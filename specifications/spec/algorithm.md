@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Individual Insurance Account Number (SNILS) (Russia)"
 identifier: rossiya-snils
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -177,5 +177,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `rossiya-snils` of `generator/defs/rossiya-snils/defs/rust.rs` in the Rust
+The reference implementation is section `rossiya-snils` of `rossiya-snils/defs/rust.rs` in the Rust
 generator, emitted as the crate [`rossiya-snils`](https://github.com/publicprojects-io/rossiya-snils/tree/main/implementations/rust).

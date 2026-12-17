@@ -1,7 +1,7 @@
 ---
 title: "rossiya-snils-with-specifications"
 identifier: rossiya-snils
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

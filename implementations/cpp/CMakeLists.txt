@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(rossiya_snils
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Individual Insurance Account Number (SNILS) of Russia"
   HOMEPAGE_URL "https://github.com/publicprojects-io/rossiya-snils/tree/main/implementations/cpp"
   LANGUAGES CXX)

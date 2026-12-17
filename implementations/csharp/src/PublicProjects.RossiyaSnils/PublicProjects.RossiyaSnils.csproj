@@ -15,7 +15,7 @@
     <RootNamespace>PublicProjects</RootNamespace>
 
     <PackageId>PublicProjects.RossiyaSnils</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>Joel Parker Henderson</Authors>
     <Description>Validate the Individual Insurance Account Number (SNILS) of Russia: format, embedded date and check digit where published.</Description>
     <PackageTags>national-identifier;identity;validation;checksum;ru</PackageTags>

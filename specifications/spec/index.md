@@ -1,7 +1,7 @@
 ---
 title: "Specification: Individual Insurance Account Number (SNILS) (Russia)"
 identifier: rossiya-snils
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Individual Insurance Account Number (SNILS) — СНИЛС (Strakhovoy Nomer Individualnogo Litsevogo Scheta) |
 | Country | Russia (Россия (Rossiya)), ISO 3166 code `RU` |
 | Slug | `rossiya-snils` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`rossiya-snils`](https://github.com/publicprojects-io/rossiya-snils/tree/main/implementations/rust) (Rust) |
 

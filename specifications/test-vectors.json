@@ -1,0 +1,96 @@
+{
+  "identifier": "rossiya-snils",
+  "crate": "rossiya-snils",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "112-233-445 95",
+      "expected": "Ok",
+      "compact": "11223344595"
+    },
+    {
+      "id": "TV-2",
+      "input": "11223344595",
+      "expected": "Ok",
+      "compact": "11223344595"
+    },
+    {
+      "id": "TV-3",
+      "input": "112-233-445 96",
+      "expected": "Checksum",
+      "compact": "11223344596"
+    },
+    {
+      "id": "TV-4",
+      "input": "112-233-445 9",
+      "expected": "Length",
+      "compact": "1122334459"
+    },
+    {
+      "id": "TV-5",
+      "input": "112-233-445 9x",
+      "expected": "Characters",
+      "compact": "1122334459x"
+    },
+    {
+      "id": "TV-6",
+      "input": "22222207800",
+      "expected": "Ok",
+      "compact": "22222207800"
+    },
+    {
+      "id": "TV-7",
+      "input": "22222207900",
+      "expected": "Ok",
+      "compact": "22222207900"
+    },
+    {
+      "id": "TV-8",
+      "input": "99999999093",
+      "expected": "Ok",
+      "compact": "99999999093"
+    },
+    {
+      "id": "TV-9",
+      "input": "22222207801",
+      "expected": "Checksum",
+      "compact": "22222207801"
+    },
+    {
+      "id": "TV-10",
+      "input": "§12-233-445 95",
+      "expected": "Characters",
+      "compact": "§1223344595"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "112-233-445 95",
+      "compact": "11223344595"
+    },
+    {
+      "id": "CV-2",
+      "input": "112-233-445 96",
+      "compact": "11223344596"
+    },
+    {
+      "id": "CV-3",
+      "input": "112-233-445 9",
+      "compact": "1122334459"
+    },
+    {
+      "id": "CV-4",
+      "input": "112-233-445 9x",
+      "compact": "1122334459x"
+    }
+  ]
+}

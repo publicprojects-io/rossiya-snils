@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/rossiya-snils-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/rossiya-snils-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/rossiya-snils-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [SNILS (Russia)](https://en.wikipedia.org/wiki/SNILS_(Russia))
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`rossiya-snils-c`](rossiya-snils-c/) | [README](rossiya-snils-c/README.md) | [spec](rossiya-snils-c/spec/index.md) |
-| C++ | [`rossiya-snils-cpp`](rossiya-snils-cpp/) | [README](rossiya-snils-cpp/README.md) | [spec](rossiya-snils-cpp/spec/index.md) |
-| C# | [`rossiya-snils-csharp`](rossiya-snils-csharp/) | [README](rossiya-snils-csharp/README.md) | [spec](rossiya-snils-csharp/spec/index.md) |
-| Elixir | [`rossiya-snils-elixir`](rossiya-snils-elixir/) | [README](rossiya-snils-elixir/README.md) | [spec](rossiya-snils-elixir/spec/index.md) |
-| Go | [`rossiya-snils-go`](rossiya-snils-go/) | [README](rossiya-snils-go/README.md) | [spec](rossiya-snils-go/spec/index.md) |
-| Java | [`rossiya-snils-java`](rossiya-snils-java/) | [README](rossiya-snils-java/README.md) | [spec](rossiya-snils-java/spec/index.md) |
-| JavaScript | [`rossiya-snils-javascript`](rossiya-snils-javascript/) | [README](rossiya-snils-javascript/README.md) | [spec](rossiya-snils-javascript/spec/index.md) |
-| Kotlin | [`rossiya-snils-kotlin`](rossiya-snils-kotlin/) | [README](rossiya-snils-kotlin/README.md) | [spec](rossiya-snils-kotlin/spec/index.md) |
-| PHP | [`rossiya-snils-php`](rossiya-snils-php/) | [README](rossiya-snils-php/README.md) | [spec](rossiya-snils-php/spec/index.md) |
-| Python | [`rossiya-snils-python`](rossiya-snils-python/) | [README](rossiya-snils-python/README.md) | [spec](rossiya-snils-python/spec/index.md) |
-| Ruby | [`rossiya-snils-ruby`](rossiya-snils-ruby/) | [README](rossiya-snils-ruby/README.md) | [spec](rossiya-snils-ruby/spec/index.md) |
-| Rust | [`rossiya-snils-rust`](rossiya-snils-rust/) | [README](rossiya-snils-rust/README.md) | [spec](rossiya-snils-rust/spec/index.md) |
-| Swift | [`rossiya-snils-swift`](rossiya-snils-swift/) | [README](rossiya-snils-swift/README.md) | [spec](rossiya-snils-swift/spec/index.md) |
-| TypeScript | [`rossiya-snils-typescript`](rossiya-snils-typescript/) | [README](rossiya-snils-typescript/README.md) | [spec](rossiya-snils-typescript/spec/index.md) |
-| Zig | [`rossiya-snils-zig`](rossiya-snils-zig/) | [README](rossiya-snils-zig/README.md) | [spec](rossiya-snils-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/rossiya-snils`](https://github.com/publicprojects-io/rossiya-snils),
+administered by the `publicprojects-io/rossiya-snils-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
